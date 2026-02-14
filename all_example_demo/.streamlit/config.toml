@@ -1,0 +1,4 @@
+[
+server
+]
+enableStaticServing = true  # 核心：启用静态文件服务

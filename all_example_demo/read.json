@@ -1,0 +1,56 @@
+{  
+  "name": "Marvel Universe",  
+  "img": "https://raw.githubusercontent.com/ChrisDelClea/streamlit-agraph/main/imgs/marvel_tree.png",  
+  "children": [  
+    {  
+      "name": "Avengers",  
+      "children": [  
+        {  
+          "hero": "Iron Man",  
+          "link": "https://marvel.com/characters/iron-man",  
+          "img": "https://raw.githubusercontent.com/ChrisDelClea/streamlit-agraph/main/imgs/ironman.png"  
+        },  
+        {  
+          "hero": "Thor",  
+          "link": "https://marvel.com/characters/thor",  
+          "img": "https://raw.githubusercontent.com/ChrisDelClea/streamlit-agraph/main/imgs/thor.png"  
+        },  
+        {  
+          "hero": "Captain America",  
+          "link": "https://marvel.com/characters/captain-america",  
+          "img": "https://raw.githubusercontent.com/ChrisDelClea/streamlit-agraph/main/imgs/captain.png"  
+        }  
+      ]  
+    },  
+    {  
+      "name": "Guardians",  
+      "children": [  
+        {  
+          "hero": "Star-Lord",  
+          "link": "https://marvel.com/characters/star-lord",  
+          "img": "https://raw.githubusercontent.com/ChrisDelClea/streamlit-agraph/main/imgs/starlord.png"  
+        },  
+        {  
+          "hero": "Gamora",  
+          "link": "https://marvel.com/characters/gamora",  
+          "img": "https://raw.githubusercontent.com/ChrisDelClea/streamlit-agraph/main/imgs/gamora.png"  
+        }  
+      ]  
+    },  
+    {  
+      "name": "X-Men",  
+      "children": [  
+        {  
+          "hero": "Wolverine",  
+          "link": "https://marvel.com/characters/wolverine",  
+          "img": "https://raw.githubusercontent.com/ChrisDelClea/streamlit-agraph/main/imgs/wolverine.png"  
+        },  
+        {  
+          "hero": "Storm",  
+          "link": "https://marvel.com/characters/storm",  
+          "img": "https://raw.githubusercontent.com/ChrisDelClea/streamlit-agraph/main/imgs/storm.png"  
+        }  
+      ]  
+    }  
+  ]  
+}

@@ -1,0 +1,101 @@
+{
+  "agents": {
+    "agent_001": {
+      "id": "agent_001",
+      "name": "Orchestrator",
+      "type": "orchestrator",
+      "status": "running",
+      "description": "Main coordination agent that delegates tasks to sub-agents",
+      "parent_id": null,
+      "children_ids": [
+        "agent_002",
+        "agent_003"
+      ],
+      "metadata": {
+        "priority": "high",
+        "timeout": 300
+      },
+      "created_at": "2026-02-11T03:44:54.412484",
+      "updated_at": "2026-02-11T03:44:54.412504"
+    },
+    "agent_002": {
+      "id": "agent_002",
+      "name": "Research Agent",
+      "type": "researcher",
+      "status": "running",
+      "description": "Handles research and information gathering tasks",
+      "parent_id": "agent_001",
+      "children_ids": [
+        "agent_004",
+        "agent_005"
+      ],
+      "metadata": {
+        "specialty": "web_search",
+        "max_results": 10
+      },
+      "created_at": "2026-02-11T03:44:54.412513",
+      "updated_at": "2026-02-11T03:44:54.412513"
+    },
+    "agent_003": {
+      "id": "agent_003",
+      "name": "Code Agent",
+      "type": "coder",
+      "status": "completed",
+      "description": "Handles coding and code review tasks",
+      "parent_id": "agent_001",
+      "children_ids": [],
+      "metadata": {
+        "language": "python",
+        "framework": "streamlit"
+      },
+      "created_at": "2026-02-11T03:44:54.412518",
+      "updated_at": "2026-02-11T03:44:54.412519"
+    },
+    "agent_004": {
+      "id": "agent_004",
+      "name": "Web Search Worker",
+      "type": "worker",
+      "status": "idle",
+      "description": "Performs web searches and extracts information",
+      "parent_id": "agent_002",
+      "children_ids": [],
+      "metadata": {
+        "search_engine": "default",
+        "max_pages": 5
+      },
+      "created_at": "2026-02-11T03:44:54.412523",
+      "updated_at": "2026-02-11T03:44:54.412523"
+    },
+    "agent_005": {
+      "id": "agent_005",
+      "name": "Data Analysis Worker",
+      "type": "worker",
+      "status": "error",
+      "description": "Analyzes collected data and generates reports",
+      "parent_id": "agent_002",
+      "children_ids": [],
+      "metadata": {
+        "error": "Connection timeout after 30s"
+      },
+      "created_at": "2026-02-11T03:44:54.412538",
+      "updated_at": "2026-02-11T03:44:54.412538"
+    },
+    "agent_006": {
+      "id": "agent_006",
+      "name": "Supervisor",
+      "type": "supervisor",
+      "status": "paused",
+      "description": "Monitors and manages worker agent performance",
+      "parent_id": "agent_001",
+      "children_ids": [],
+      "metadata": {
+        "monitoring_interval": 60
+      },
+      "created_at": "2026-02-11T03:44:54.412542",
+      "updated_at": "2026-02-11T03:44:54.412542"
+    }
+  },
+  "root_ids": [
+    "agent_001"
+  ]
+}
